@@ -26,23 +26,45 @@ IT professional with **15+ years of experience** bridging **Business Analysis (B
 
 Technology-agnostic and focused on end-to-end reliability, my work connects business stakeholders and engineering teams, from requirements discovery, process mapping, User Stories, and automated/exploratory testing (REST/SOAP APIs, Webhooks, SQL, UAT) to production stability (observability, War Rooms, MTTR reduction, Root Cause Analysis, and documentation).
 
-- **Automation, Integrations & Applied AI:** Practical design of workflows combining **LLMs (Gemini, ChatGPT, Claude)**, RAG, REST APIs, webhooks, and low-code/pro-code orchestrators (**n8n**, TypeScript, SQL/PostgreSQL), always applying **Human-in-the-Loop (HITL)** approval gates and **LGPD** data protection before production.
-- **Enterprise Sustainment, QA & Governance:** High-volume operations with ServiceNow, Jira, Confluence, Postman, SQL, Dynatrace, Grafana, Zabbix, Kubernetes, Linux, Power BI, ITSM/ITIL, and Agile delivery (Scrum/Kanban).
+- **Automation, Integrations & Applied AI:** Practical design of workflows combining **LLMs (Gemini, ChatGPT, Claude)**, RAG, REST APIs, webhooks, and low-code/pro-code orchestrators (**n8n**, TypeScript, Node.js, SQL/PostgreSQL), always applying **Human-in-the-Loop (HITL)** approval gates and **LGPD** data protection before production.
+- **Enterprise Sustainment, QA & Governance:** High-volume operations with ServiceNow, Jira, Confluence, Postman, Playwright, Cypress, SQL, Dynatrace, Grafana, Zabbix, Kubernetes, Linux, Power BI, ITSM/ITIL, and Agile delivery (Scrum/Kanban).
 
 ---
 
 ## Engineering Labs & Interactive Demos
 
-> Independent study and prototyping labs built to demonstrate practical architecture, automated quality gates, PII/LGPD protection, and human-in-the-loop governance.
+> Independent study and prototyping labs built to demonstrate practical architecture, automated quality gates, PII/LGPD protection, zero-dependency supply-chain hygiene, and human-in-the-loop governance.
 
 | # | Lab | Focus & Stack | Links | Status |
 |---|---|---|---|---|
-| **01** | **n8n Omnichannel CRM/ERP Bridge** | Webhook -> LGPD Masking -> LLM Classification -> CRM/ERP Sync + Dead-Letter + HITL Approval (`n8n`, `Node.js`, `REST APIs`) | [Repo](https://github.com/william-abreu-dev/n8n-omnichannel-crm-erp-bridge) · [Live Demo](https://william-abreu-dev.github.io/n8n-omnichannel-crm-erp-bridge/) | **Live** |
+| **01** | **n8n Omnichannel CRM/ERP Bridge** | Webhook -> LGPD Masking -> LLM Classification -> Idempotent CRM/ERP Sync + Dead-Letter + HITL Approval (`n8n`, `Node.js`, `REST APIs`) | [Repo](https://github.com/william-abreu-dev/n8n-omnichannel-crm-erp-bridge) · [Live Demo](https://william-abreu-dev.github.io/n8n-omnichannel-crm-erp-bridge/) | **Live** |
 | **02** | **CX & Zendesk AI Copilot Lab** | High-volume ticket routing, Triggers, anti-loop Automations, SLA policies, citation-enforced RAG & supervised Agent Copilot (`Node.js`, `JSON`, `Postman`, `RAG`) | [Repo](https://github.com/william-abreu-dev/cx-zendesk-ai-copilot-lab) · [Live Demo](https://william-abreu-dev.github.io/cx-zendesk-ai-copilot-lab/) | **Live** |
-| **03** | **Agentic SRE, RCA & QA Shift-Left Copilot** | Alert Webhook -> PII Sanitizer -> RCA Draft + Regressive Test Case + POP update via PR/HITL (`Webhooks`, `LLMs`, `Playwright`, `GitHub Actions`) | — | Planned |
-| **04** | **Secure RAG & Read-Only Text-to-SQL** | Citation-enforced RAG + deterministic SQL guardrails blocking write/PII queries (`PostgreSQL`, `pgvector`, `TypeScript`, `Unit Tests`) | — | Planned |
-| **05** | **Legacy Bridge API Modernizer** | Strangler-pattern adapter exposing legacy CSV/XML/SQL as documented REST/OpenAPI with idempotency & UAT gates (`Node.js`, `OpenAPI`, `CI/CD`) | — | Planned |
-| **06** | **QA Engineering Lab** | Shift-Left strategy, API/UI automation (Playwright, Cypress, Supertest + Zod, zero-dep Postman runner), defect evidence, RCA docs & CI audit portal | [Repo](https://github.com/william-abreu-dev/qa-engineering-lab) · [Live Portal](https://william-abreu-dev.github.io/qa-engineering-lab/) | **Live** |
+| **03** | **Agentic SRE, RCA & QA Shift-Left Copilot** | Alert Webhook -> Secrets/LGPD Scrub -> RCA Investigator -> Playwright Regressive Test + POP via Draft PR & HITL (`Node.js`, `Webhooks`, `Playwright`, `GitHub Actions`) | [Repo](https://github.com/william-abreu-dev/agentic-sre-rca-qa-copilot) · [Live Demo](https://william-abreu-dev.github.io/agentic-sre-rca-qa-copilot/) | **Live** |
+| **04** | **Secure RAG & Read-Only Text-to-SQL** | Citation-enforced RAG + deterministic SQL firewall blocking DDL/DML, PII columns & `SELECT *` + PostgreSQL read-only blueprint & HITL BI export (`PostgreSQL`, `Node.js`, `SQL Security`) | [Repo](https://github.com/william-abreu-dev/secure-rag-text2sql-governance) · [Live Demo](https://william-abreu-dev.github.io/secure-rag-text2sql-governance/) | **Live** |
+| **05** | **Legacy Bridge API Modernizer** | Strangler Fig adapter exposing legacy CSV/XML as documented REST/OpenAPI 3.1 with LGPD anonymization, SHA-256 idempotency, reconciliation & UAT HITL gate (`Node.js`, `OpenAPI 3.1`, `CI/CD`) | [Repo](https://github.com/william-abreu-dev/legacy-bridge-api-modernizer) · [Live Demo](https://william-abreu-dev.github.io/legacy-bridge-api-modernizer/) | **Live** |
+| **06** | **QA Engineering Lab** | Shift-Left strategy, Smoke, REST API contracts (Supertest + Zod + zero-dep Postman runner), BDD/Gherkin, Playwright Web/Mobile, Cypress & CI audit portal (`Playwright`, `Cypress`, `Node.js`) | [Repo](https://github.com/william-abreu-dev/qa-engineering-lab) · [Live Portal](https://william-abreu-dev.github.io/qa-engineering-lab/) | **Live** |
+
+---
+
+## Live CI & Repository Health
+
+| Lab | CI / Quality Gate | Interactive Demo |
+|---|---|---|
+| **01 · n8n-omnichannel-crm-erp-bridge** | [![Guardrails CI](https://github.com/william-abreu-dev/n8n-omnichannel-crm-erp-bridge/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/n8n-omnichannel-crm-erp-bridge/actions/workflows/ci-and-pages.yml) | [Open Simulator](https://william-abreu-dev.github.io/n8n-omnichannel-crm-erp-bridge/) |
+| **02 · cx-zendesk-ai-copilot-lab** | [![CX Guardrails CI](https://github.com/william-abreu-dev/cx-zendesk-ai-copilot-lab/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/cx-zendesk-ai-copilot-lab/actions/workflows/ci-and-pages.yml) | [Open Simulator](https://william-abreu-dev.github.io/cx-zendesk-ai-copilot-lab/) |
+| **03 · agentic-sre-rca-qa-copilot** | [![SRE Guardrails CI](https://github.com/william-abreu-dev/agentic-sre-rca-qa-copilot/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/agentic-sre-rca-qa-copilot/actions/workflows/ci-and-pages.yml) | [Open War Room](https://william-abreu-dev.github.io/agentic-sre-rca-qa-copilot/) |
+| **04 · secure-rag-text2sql-governance** | [![RAG & SQL CI](https://github.com/william-abreu-dev/secure-rag-text2sql-governance/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/secure-rag-text2sql-governance/actions/workflows/ci-and-pages.yml) | [Open Firewall](https://william-abreu-dev.github.io/secure-rag-text2sql-governance/) |
+| **05 · legacy-bridge-api-modernizer** | [![Legacy Bridge CI](https://github.com/william-abreu-dev/legacy-bridge-api-modernizer/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/legacy-bridge-api-modernizer/actions/workflows/ci-and-pages.yml) | [Open Modernizer](https://william-abreu-dev.github.io/legacy-bridge-api-modernizer/) |
+| **06 · qa-engineering-lab** | [![QA Pipeline](https://github.com/william-abreu-dev/qa-engineering-lab/actions/workflows/qa-pipeline.yml/badge.svg)](https://github.com/william-abreu-dev/qa-engineering-lab/actions/workflows/qa-pipeline.yml) | [Open Audit Portal](https://william-abreu-dev.github.io/qa-engineering-lab/) |
+
+<div align="center">
+
+<img src="https://img.shields.io/github/stars/william-abreu-dev?affiliations=OWNER&style=flat-square&color=2457FF&label=Total%20Stars" alt="Total Stars" />
+<img src="https://img.shields.io/github/followers/william-abreu-dev?style=flat-square&color=181717&label=Followers" alt="Followers" />
+<img src="https://img.shields.io/badge/Supply%20Chain-0%20Vulnerabilities-009739?style=flat-square" alt="0 Vulnerabilities" />
+<img src="https://img.shields.io/badge/Live%20Demos-6%20of%206-2457FF?style=flat-square" alt="6 of 6 Live Demos" />
+
+</div>
 
 ---
 
@@ -67,9 +89,9 @@ Technology-agnostic and focused on end-to-end reliability, my work connects busi
 <p>
   <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-111827?style=flat-square&logo=openai&logoColor=white" alt="LLMs & RAG" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/REST%20%26%20Webhooks-2457FF?style=flat-square" alt="REST & Webhooks" />
+  <img src="https://img.shields.io/badge/REST%20%26%20OpenAPI-2457FF?style=flat-square" alt="REST & OpenAPI" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL%20%2F%20SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL / SQL" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
@@ -98,21 +120,3 @@ Technology-agnostic and focused on end-to-end reliability, my work connects busi
 - **MBA em Gestão da Tecnologia da Informação** · UNIDERP (2020)
 - **Graduação Tecnológica em Gestão da Tecnologia da Informação** · Universidade Anhanguera (2014–2016)
 - **Certifications & Training:** Scrum Foundation Professional Certificate (**SFPC · CertiProf**), ITIL Foundation v3, Privacidade e Proteção de Dados (**LGPD · SENAI**), AWS Cloud Foundations, Azure Foundations, DevOps Essentials, Postman API Testing, Power BI para BI & Data Science, Automação de Processos, Inteligência Artificial para Negócios.
-
----
-
-## Live CI & Repository Health
-
-| Lab | CI / Quality Gate | Live Interactive Demo |
-|---|---|---|
-| **n8n-omnichannel-crm-erp-bridge** | [![Guardrails CI](https://github.com/william-abreu-dev/n8n-omnichannel-crm-erp-bridge/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/n8n-omnichannel-crm-erp-bridge/actions/workflows/ci-and-pages.yml) | [Open Simulator](https://william-abreu-dev.github.io/n8n-omnichannel-crm-erp-bridge/) |
-| **cx-zendesk-ai-copilot-lab** | [![CX Guardrails CI](https://github.com/william-abreu-dev/cx-zendesk-ai-copilot-lab/actions/workflows/ci-and-pages.yml/badge.svg)](https://github.com/william-abreu-dev/cx-zendesk-ai-copilot-lab/actions/workflows/ci-and-pages.yml) | [Open Simulator](https://william-abreu-dev.github.io/cx-zendesk-ai-copilot-lab/) |
-| **qa-engineering-lab** | [![QA Pipeline](https://github.com/william-abreu-dev/qa-engineering-lab/actions/workflows/qa-pipeline.yml/badge.svg)](https://github.com/william-abreu-dev/qa-engineering-lab/actions/workflows/qa-pipeline.yml) | [Open Audit Portal](https://william-abreu-dev.github.io/qa-engineering-lab/) |
-
-<div align="center">
-
-<img src="https://img.shields.io/github/stars/william-abreu-dev?affiliations=OWNER&style=flat-square&color=2457FF&label=Total%20Stars" alt="Total Stars" />
-<img src="https://img.shields.io/github/followers/william-abreu-dev?style=flat-square&color=181717&label=Followers" alt="Followers" />
-<img src="https://img.shields.io/badge/Supply%20Chain-0%20Vulnerabilities-009739?style=flat-square" alt="0 Vulnerabilities" />
-
-</div>
